@@ -7,6 +7,6 @@ export {
   normalizeError,
   serializeError,
   statusCodeForErrorCode,
-} from "./errors";
+} from "./errors.js";
 
-export type { ErrorCode, SerializedError } from "./errors";
+export type { ErrorCode, SerializedError } from "./errors.js";

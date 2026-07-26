@@ -8,7 +8,13 @@ const commonGlobals = {
 
 export default [
   {
-    ignores: ["node_modules/**", "dist/**", "build/**", "coverage/**", "package-lock.json"],
+    ignores: [
+      "node_modules/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/coverage/**",
+      "package-lock.json",
+    ],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,

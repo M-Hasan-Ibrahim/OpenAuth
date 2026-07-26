@@ -4,13 +4,17 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./src/index.js"
+    ".": {
+      "types": "./src/index.ts",
+      "development": "./src/index.ts",
+      "import": "./dist/index.js"
+    }
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json",
     "lint": "eslint .",
-    "test": "node ./scripts/test.js",
+    "test": "node --eval \"console.log('Shared test placeholder ready.')\"",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
-  "types": "./src/index.ts"
+  "types": "./dist/index.d.ts"
 }

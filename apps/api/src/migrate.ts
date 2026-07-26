@@ -1,8 +1,8 @@
-import "./env";
+import "./env.js";
 
-import { closeDb, db } from "./db";
+import { closeDb, db } from "./db.js";
 import { formatError } from "@openauth/shared";
-import { ensureMigrationsTable, getAppliedMigrationNames, readMigrations } from "./migrations";
+import { ensureMigrationsTable, getAppliedMigrationNames, readMigrations } from "./migrations.js";
 
 try {
   const migrations = await readMigrations();

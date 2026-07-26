@@ -1,6 +1,6 @@
-import "./env";
+import "./env.js";
 
-import { closeDb, db } from "./db";
+import { closeDb, db } from "./db.js";
 import { formatError } from "@openauth/shared";
 
 const expectedTables = ["users", "oauth_accounts", "refresh_tokens", "verification_codes"];

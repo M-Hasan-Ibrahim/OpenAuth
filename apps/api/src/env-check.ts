@@ -1,4 +1,4 @@
-import { env, envWarnings } from "./env";
+import { env, envWarnings } from "./env.js";
 
 console.log("Environment variables OK.");
 console.log(`Loaded environment: ${env.NODE_ENV}`);
