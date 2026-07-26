@@ -1,1 +1,15 @@
 *.pdf
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.production.local
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Logs
+*.log

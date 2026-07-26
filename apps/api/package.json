@@ -1,0 +1,23 @@
+{
+  "name": "@openauth/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node ./src/server.js",
+    "build": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "node ./scripts/test.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "db:check": "tsx ./src/db-check.ts",
+    "schema:check": "tsx ./src/schema-check.ts",
+    "db:migrate": "tsx ./src/migrate.ts",
+    "db:migrations": "tsx ./src/migrations-status.ts",
+    "env:check": "tsx ./src/env-check.ts"
+  },
+  "dependencies": {
+    "@openauth/shared": "0.1.0",
+    "dotenv": "^17.4.2",
+    "pg": "^8.22.0"
+  }
+}
